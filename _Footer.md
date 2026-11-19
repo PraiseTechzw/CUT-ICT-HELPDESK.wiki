@@ -1,0 +1,1 @@
+Canonical source: [`docs/`](https://github.com/PraiseTechzw/CUT-ICT-HELPDESK/tree/main/docs) · [GitHub Pages site](https://praisetechzw.github.io/CUT-ICT-HELPDESK/) · Prototype for CUT ICT review — not an approved production deployment.
